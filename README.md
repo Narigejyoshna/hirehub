@@ -67,12 +67,8 @@ Open the URL displayed in the terminal.
 
 ### Login Page
 
-![Login Page]<img width="253" height="220" alt="image" src="https://github.com/user-attachments/assets/79864065-3494-4dcc-ba8c-43955195af1f" />
+<img width="253" height="220" alt="image" src="https://github.com/user-attachments/assets/79864065-3494-4dcc-ba8c-43955195af1f" />
 
-
-### Company Dashboard
-
-![Company Dashboard]<img width="817" height="1066" alt="image" src="https://github.com/user-attachments/assets/74a4abee-e38b-426a-8bce-af23876cc4a5" />
 
 
 ## AI Development Experience – Code0
