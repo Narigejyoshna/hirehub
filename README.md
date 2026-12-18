@@ -44,9 +44,3 @@ cd client
 npm install
 npm run dev
 ```
-
-## Author
-
-**Narige Jyoshna**
-
-B.Tech – Computer Science and Engineering
